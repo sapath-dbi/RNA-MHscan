@@ -3,9 +3,8 @@
 **An RNA-based pipeline for detecting microhomology at *BCR::ABL1* genomic breakpoints from
 total-RNA hybridization-capture sequencing.**
 
-[![tests](https://github.com/sapath-dbi/RNA-MHscan/actions/workflows/tests.yml/badge.svg)](https://github.com/sapath-dbi/RNA-MHscan/actions)
 ![version](https://img.shields.io/badge/version-1.0.0-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
+![license](https://img.shields.io/badge/license-research%20use%20only-orange)
 <!-- DOI badge: add after the first Zenodo release -->
 
 Total-RNA capture sequencing retains pre-spliced transcripts, so reads spanning the genomic
@@ -97,17 +96,8 @@ All columns: [docs/output_columns.md](docs/output_columns.md). IGV files are in 
 
 Full reference: [docs/manual.md](docs/manual.md). Method details: [docs/method.md](docs/method.md).
 
-## Limitations
-
-- Breakpoints must be supplied; RNA-MHscan does not detect them.
-- Developed on GRCh37 total-RNA capture data aligned with STAR; other data types are untested.
-- *BCR::ABL1* or *ABL1::BCR* inversions are only annotated (`--inversions`), not resolved.
-- Long tandem repeats spanning the junction remain ambiguous; review these in IGV.
-
-## Citation
-
-Jiang Y, et al. [manuscript title]. [journal, year]. DOI: [ ]
-
 ## Licence
 
-MIT (see [LICENSE](LICENSE)). Questions and bug reports: GitHub issue tracker.
+RNA-MHscan is free for **non-commercial academic research use only**. Redistribution, publication of
+modified versions and any commercial use require prior written permission from the copyright
+holder. See [LICENSE](LICENSE) for the full terms. Questions and bug reports: GitHub issue tracker.

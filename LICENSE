@@ -1,21 +1,37 @@
-MIT License
+# RNA-MHscan Research Use Only License
 
-Copyright (c) 2026 Yiming Jiang [and co-authors / institution - confirm]
+Copyright (c) 2026 SA Pathology and Adelaide University. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 1. Permitted Use
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted, free of charge, to download, install, use, and modify RNA-MHscan solely for non-commercial academic research purposes, subject to the conditions of this License.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## 2. Restrictions
+
+Without prior written permission from the copyright holder, users may not:
+
+- Redistribute, publish, or share the Software, in whole or in part, with third parties.
+- Redistribute or publish modified versions of the Software.
+- Sublicense, sell, rent, or otherwise commercially exploit the Software.
+- Incorporate the Software into commercial products or services.
+- Use the Software for commercial purposes.
+
+Modifications are permitted exclusively for internal, non-commercial academic research and must not be distributed to third parties without prior written permission.
+
+## 3. Copyright and Attribution
+
+All permitted copies and modified versions must retain the original copyright notice and this License.
+
+Users are requested to cite the associated RNA-MHscan publication when reporting research conducted using the Software.
+
+## 4. Ownership
+
+All intellectual property rights in the original Software remain with the respective copyright holder(s).
+
+This License does not transfer ownership of the Software or grant any rights beyond those expressly stated.
+
+## 5. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER(S) SHALL NOT BE LIABLE FOR CLAIMS, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
