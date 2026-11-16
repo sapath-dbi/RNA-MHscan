@@ -3,7 +3,7 @@
 **An RNA-based pipeline for detecting microhomology at *BCR::ABL1* genomic breakpoints from
 total-RNA hybridization-capture sequencing.**
 
-[![tests](https://github.com/sapath-dbi/RNA-MHscan/actions/workflows/tests.yml/badge.svg)](https://github.com/sapath-dbi/RNA-MHscan/actions)
+(https://github.com/sapath-dbi/RNA-MHscan/actions/workflows/tests.yml/badge.svg)](https://github.com/sapath-dbi/RNA-MHscan/actions)
 ![version](https://img.shields.io/badge/version-1.0.0-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 <!-- DOI badge: add after the first Zenodo release -->
