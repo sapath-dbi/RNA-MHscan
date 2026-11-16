@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RNA-MHscan: an RNA-based pipeline for detecting microhomology at BCR::ABL1 genomic breakpoints from total-RNA hybridization-capture sequencing"
+version: 1.0.0
+doi: 10.5281/zenodo.XXXXXXX
+date-released: 2026-XX-XX
+authors:
+  - family-names: Jiang
+    given-names: Yiming
+    affiliation: "Adelaide University"
+repository-code: "https://github.com/sapath-dbi/RNA-MHscan"
+license: MIT
+keywords:
+  - BCR::ABL1
+  - microhomology
+  - MMEJ
+  - chronic myeloid leukemia
+  - RNA sequencing

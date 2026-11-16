@@ -1,0 +1,3883 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1260 688"
+   width="1260"
+   height="688"
+   version="1.1"
+   id="svg243"
+   sodipodi:docname="RNA-MHscan_workflow.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:export-filename="RNA-MHscan_workflow.png"
+   inkscape:export-xdpi="300"
+   inkscape:export-ydpi="300"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview243"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.86625312"
+     inkscape:cx="1198.2641"
+     inkscape:cy="492.35032"
+     inkscape:window-width="1147"
+     inkscape:window-height="716"
+     inkscape:window-x="0"
+     inkscape:window-y="29"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg243" />
+  <defs
+     id="defs1">
+    <marker
+       id="arr"
+       viewBox="0 0 10 10"
+       refX="9"
+       refY="5"
+       markerWidth="7"
+       markerHeight="7"
+       orient="auto-start-reverse">
+      <path
+         d="M0 0L10 5L0 10z"
+         fill="#8a95a1"
+         id="path1" />
+    </marker>
+    <pattern
+       id="hatch"
+       width="5"
+       height="5"
+       patternUnits="userSpaceOnUse"
+       patternTransform="rotate(45)">
+      <rect
+         width="5"
+         height="5"
+         fill="#e9ecef"
+         id="rect1" />
+      <line
+         x1="0"
+         y1="0"
+         x2="0"
+         y2="5"
+         stroke="#b9c0c7"
+         stroke-width="1.6"
+         id="line1" />
+    </pattern>
+  </defs>
+  <rect
+     x="0"
+     y="0"
+     width="1260"
+     height="688"
+     rx="0"
+     fill="#ffffff"
+     stroke="none"
+     stroke-width="1"
+     id="rect2" />
+  <rect
+     x="16"
+     y="20"
+     width="150"
+     height="300"
+     rx="10"
+     fill="#f7f9fb"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect3" />
+  <text
+     x="91.0"
+     y="47"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="middle"
+     id="text3">Input</text>
+  <path
+     d="M30 68 H55 L64 77 V110 H30 Z"
+     fill="#ffffff"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path3" />
+  <path
+     d="M55 68 V77 H64"
+     fill="none"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path4" />
+  <line
+     x1="36"
+     y1="81"
+     x2="56"
+     y2="81"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line4" />
+  <line
+     x1="36"
+     y1="86"
+     x2="56"
+     y2="86"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line5" />
+  <line
+     x1="36"
+     y1="91"
+     x2="56"
+     y2="91"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line6" />
+  <rect
+     x="27"
+     y="94"
+     width="40"
+     height="13"
+     rx="2"
+     fill="#6b7c8f"
+     stroke="none"
+     stroke-width="1"
+     id="rect6" />
+  <text
+     x="47.0"
+     y="104"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text6">CRAM</text>
+  <text
+     x="74"
+     y="84"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text7">Chimeric.out</text>
+  <text
+     x="74"
+     y="99"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text8">STAR chimeric</text>
+  <text
+     x="74"
+     y="112"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text9">CRAM / BAM</text>
+  <path
+     d="M30 130 H55 L64 139 V172 H30 Z"
+     fill="#ffffff"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path9" />
+  <path
+     d="M55 130 V139 H64"
+     fill="none"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path10" />
+  <line
+     x1="36"
+     y1="143"
+     x2="56"
+     y2="143"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line10" />
+  <line
+     x1="36"
+     y1="148"
+     x2="56"
+     y2="148"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line11" />
+  <line
+     x1="36"
+     y1="153"
+     x2="56"
+     y2="153"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line12" />
+  <rect
+     x="27"
+     y="156"
+     width="40"
+     height="13"
+     rx="2"
+     fill="#6b7c8f"
+     stroke="none"
+     stroke-width="1"
+     id="rect12" />
+  <text
+     x="47.0"
+     y="166"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text12">CRAM</text>
+  <text
+     x="74"
+     y="146"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text13">Aligned.out</text>
+  <text
+     x="74"
+     y="161"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text14">STAR main</text>
+  <text
+     x="74"
+     y="174"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text15">CRAM / BAM</text>
+  <path
+     d="M30 192 H55 L64 201 V234 H30 Z"
+     fill="#ffffff"
+     stroke="#2e9e5b"
+     stroke-width="1.4"
+     id="path15" />
+  <path
+     d="M55 192 V201 H64"
+     fill="none"
+     stroke="#2e9e5b"
+     stroke-width="1.4"
+     id="path16" />
+  <line
+     x1="36"
+     y1="205"
+     x2="56"
+     y2="205"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line16" />
+  <line
+     x1="36"
+     y1="210"
+     x2="56"
+     y2="210"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line17" />
+  <line
+     x1="36"
+     y1="215"
+     x2="56"
+     y2="215"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line18" />
+  <rect
+     x="27"
+     y="218"
+     width="40"
+     height="13"
+     rx="2"
+     fill="#2e9e5b"
+     stroke="none"
+     stroke-width="1"
+     id="rect18" />
+  <text
+     x="47.0"
+     y="228"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text18">CSV</text>
+  <text
+     x="74"
+     y="208"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text19">samplesheet</text>
+  <text
+     x="74"
+     y="223"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text20">curated BCR /</text>
+  <text
+     x="74"
+     y="236"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text21">ABL1 breakpoints</text>
+  <path
+     d="M30 254 H55 L64 263 V296 H30 Z"
+     fill="#ffffff"
+     stroke="#8e6bbf"
+     stroke-width="1.4"
+     id="path21" />
+  <path
+     d="M55 254 V263 H64"
+     fill="none"
+     stroke="#8e6bbf"
+     stroke-width="1.4"
+     id="path22" />
+  <line
+     x1="36"
+     y1="267"
+     x2="56"
+     y2="267"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line22" />
+  <line
+     x1="36"
+     y1="272"
+     x2="56"
+     y2="272"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line23" />
+  <line
+     x1="36"
+     y1="277"
+     x2="56"
+     y2="277"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line24" />
+  <rect
+     x="27"
+     y="280"
+     width="40"
+     height="13"
+     rx="2"
+     fill="#8e6bbf"
+     stroke="none"
+     stroke-width="1"
+     id="rect24" />
+  <text
+     x="47.0"
+     y="290"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text24">FA</text>
+  <text
+     x="74"
+     y="270"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text25">GRCh37</text>
+  <text
+     x="74"
+     y="285"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text26">reference</text>
+  <text
+     x="74"
+     y="298"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text27">FASTA</text>
+  <path
+     d="M166 170.0 H194"
+     stroke="#8a95a1"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path27" />
+  <rect
+     x="196"
+     y="20"
+     width="270"
+     height="300"
+     rx="10"
+     fill="#ffffff"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect27" />
+  <path
+     d="M196 30 A10 10 0 0 1 206 20 H456 A10 10 0 0 1 466 30 V62 H196 Z"
+     fill="#eef3f8"
+     id="path28" />
+  <line
+     x1="196"
+     y1="62"
+     x2="466"
+     y2="62"
+     stroke="#cbd3db"
+     stroke-width="1"
+     id="line28" />
+  <circle
+     cx="218"
+     cy="41"
+     r="12"
+     fill="#1f3b57"
+     id="circle28" />
+  <text
+     x="218"
+     y="46"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="14"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text28">1</text>
+  <text
+     x="238"
+     y="46.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text29">Alignment QC</text>
+  <text
+     x="331"
+     y="290"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5px"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text30"><tspan
+   style="fill:#aa0000"
+   id="tspan256">Truncated files</tspan>, <tspan
+   style="fill:#aa0000"
+   id="tspan257">missing EOF blocks</tspan></text>
+  <text
+     x="331"
+     y="306"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5px"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text31">and <tspan
+   style="fill:#aa0000"
+   id="tspan258">invalid headers</tspan> are flagged</text>
+  <path
+     d="M236 106 H267 L276 115 V156 H236 Z"
+     fill="#ffffff"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path31" />
+  <path
+     d="M267 106 V115 H276"
+     fill="none"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path32" />
+  <line
+     x1="242"
+     y1="119"
+     x2="268"
+     y2="119"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line32" />
+  <line
+     x1="242"
+     y1="124"
+     x2="268"
+     y2="124"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line33" />
+  <line
+     x1="242"
+     y1="129"
+     x2="268"
+     y2="129"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line34" />
+  <rect
+     x="233"
+     y="140"
+     width="46"
+     height="13"
+     rx="2"
+     fill="#6b7c8f"
+     stroke="none"
+     stroke-width="1"
+     id="rect34" />
+  <text
+     x="256.0"
+     y="150"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text34">BAM</text>
+  <circle
+     cx="276"
+     cy="108"
+     r="10"
+     fill="#2e9e5b"
+     id="circle34" />
+  <path
+     d="M271.5 108.5 L275.0 112.0 L281.0 104.5"
+     stroke="#fff"
+     stroke-width="2.80"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="path34" />
+  <text
+     x="256"
+     y="178"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#2e9e5b"
+     text-anchor="middle"
+     id="text35">intact</text>
+  <path
+     d="M312 106 H343 L352 115 V156 H312 Z"
+     fill="#ffffff"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path35" />
+  <path
+     d="M343 106 V115 H352"
+     fill="none"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path36" />
+  <line
+     x1="318"
+     y1="119"
+     x2="344"
+     y2="119"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line36" />
+  <line
+     x1="318"
+     y1="124"
+     x2="344"
+     y2="124"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line37" />
+  <line
+     x1="318"
+     y1="129"
+     x2="344"
+     y2="129"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line38" />
+  <rect
+     x="309"
+     y="140"
+     width="46"
+     height="13"
+     rx="2"
+     fill="#6b7c8f"
+     stroke="none"
+     stroke-width="1"
+     id="rect38" />
+  <text
+     x="332.0"
+     y="150"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text38">CRAM</text>
+  <circle
+     cx="352"
+     cy="108"
+     r="10"
+     fill="#2e9e5b"
+     id="circle38" />
+  <path
+     d="M347.5 108.5 L351.0 112.0 L357.0 104.5"
+     stroke="#fff"
+     stroke-width="2.80"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="path38" />
+  <text
+     x="332"
+     y="178"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#2e9e5b"
+     text-anchor="middle"
+     id="text39">intact</text>
+  <path
+     d="M388 106 H419 L428 115 V156 H388 Z"
+     fill="#ffffff"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path39" />
+  <path
+     d="M419 106 V115 H428"
+     fill="none"
+     stroke="#6b7c8f"
+     stroke-width="1.4"
+     id="path40" />
+  <line
+     x1="394"
+     y1="119"
+     x2="420"
+     y2="119"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line40" />
+  <line
+     x1="394"
+     y1="124"
+     x2="420"
+     y2="124"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line41" />
+  <line
+     x1="394"
+     y1="129"
+     x2="420"
+     y2="129"
+     stroke="#cfd5db"
+     stroke-width="1.4"
+     id="line42" />
+  <rect
+     x="385"
+     y="140"
+     width="46"
+     height="13"
+     rx="2"
+     fill="#6b7c8f"
+     stroke="none"
+     stroke-width="1"
+     id="rect42" />
+  <text
+     x="408.0"
+     y="150"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text42">CRAM</text>
+  <circle
+     cx="428"
+     cy="108"
+     r="10"
+     fill="#c62828"
+     id="circle42" />
+  <path
+     d="M424.2 104.2 L431.8 111.8 M431.8 104.2 L424.2 111.8"
+     stroke="#fff"
+     stroke-width="2.80"
+     stroke-linecap="round"
+     id="path42" />
+  <text
+     x="408"
+     y="178"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c62828"
+     text-anchor="middle"
+     id="text43">truncated</text>
+  <rect
+     x="258"
+     y="206"
+     width="146"
+     height="26"
+     rx="5"
+     fill="#f3f5f7"
+     stroke="#d5dbe1"
+     stroke-width="1"
+     id="rect43" />
+  <text
+     x="331.0"
+     y="223.5"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="middle"
+     id="text44">samtools quickcheck</text>
+  <path
+     d="M466 170.0 H486"
+     stroke="#8a95a1"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path44" />
+  <rect
+     x="488"
+     y="20"
+     width="270"
+     height="300"
+     rx="10"
+     fill="#ffffff"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect44" />
+  <path
+     d="M488 30 A10 10 0 0 1 498 20 H748 A10 10 0 0 1 758 30 V62 H488 Z"
+     fill="#eef3f8"
+     id="path45" />
+  <line
+     x1="488"
+     y1="62"
+     x2="758"
+     y2="62"
+     stroke="#cbd3db"
+     stroke-width="1"
+     id="line45" />
+  <circle
+     cx="510"
+     cy="41"
+     r="12"
+     fill="#1f3b57"
+     id="circle45" />
+  <text
+     x="510"
+     y="46"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="14"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text45">2</text>
+  <text
+     x="530"
+     y="46.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text46">Candidate junction reads</text>
+  <text
+     x="623.0"
+     y="290"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text47">Soft-clipped reads at breakpoint ±5 bp;</text>
+  <text
+     x="623.0"
+     y="306"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text48">clip ≥10 bp, no splicing (N)</text>
+  <line
+     x1="512"
+     y1="90"
+     x2="734"
+     y2="90"
+     stroke="#2e6db4"
+     stroke-width="3"
+     id="line48" />
+  <text
+     x="512"
+     y="82"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="start"
+     id="text49"><tspan
+   style="font-style:italic"
+   id="tspan245">BCR</tspan> (chr22)</text>
+  <rect
+     x="629"
+     y="76"
+     width="18"
+     height="168"
+     rx="0"
+     fill="#fff4e6"
+     stroke="none"
+     stroke-width="1"
+     id="rect49" />
+  <line
+     x1="638"
+     y1="74"
+     x2="638"
+     y2="246"
+     stroke="#d9822b"
+     stroke-width="1.4"
+     stroke-dasharray="4 3"
+     id="line49" />
+  <text
+     x="650"
+     y="82"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="start"
+     id="text50">breakpoint</text>
+  <rect
+     x="538"
+     y="106"
+     width="100"
+     height="10"
+     rx="2"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect50" />
+  <rect
+     x="638"
+     y="106"
+     width="52"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1"
+     id="rect51" />
+  <circle
+     cx="726"
+     cy="111"
+     r="7"
+     fill="#2e9e5b"
+     id="circle51" />
+  <path
+     d="M722.85 111.35 L725.3 113.8 L729.5 108.55"
+     stroke="#fff"
+     stroke-width="1.96"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="path51" />
+  <rect
+     x="564"
+     y="131"
+     width="74"
+     height="10"
+     rx="2"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect52" />
+  <rect
+     x="638"
+     y="131"
+     width="40"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1"
+     id="rect53" />
+  <circle
+     cx="726"
+     cy="136"
+     r="7"
+     fill="#2e9e5b"
+     id="circle53" />
+  <path
+     d="M722.85 136.35 L725.3 138.8 L729.5 133.55"
+     stroke="#fff"
+     stroke-width="1.96"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="path53" />
+  <rect
+     x="516"
+     y="156"
+     width="122"
+     height="10"
+     rx="2"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect54" />
+  <rect
+     x="638"
+     y="156"
+     width="34"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1"
+     id="rect55" />
+  <circle
+     cx="726"
+     cy="161"
+     r="7"
+     fill="#2e9e5b"
+     id="circle55" />
+  <path
+     d="M722.85 161.35 L725.3 163.8 L729.5 158.55"
+     stroke="#fff"
+     stroke-width="1.96"
+     fill="none"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     id="path55" />
+  <rect
+     x="550"
+     y="181"
+     width="102"
+     height="10"
+     rx="2"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect56" />
+  <rect
+     x="652"
+     y="181"
+     width="4"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1"
+     id="rect57" />
+  <circle
+     cx="726"
+     cy="186"
+     r="7"
+     fill="#c62828"
+     id="circle57" />
+  <path
+     d="M723.34 183.34 L728.66 188.66 M728.66 183.34 L723.34 188.66"
+     stroke="#fff"
+     stroke-width="1.96"
+     stroke-linecap="round"
+     id="path57" />
+  <rect
+     x="528"
+     y="206"
+     width="40"
+     height="10"
+     rx="2"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect58" />
+  <line
+     x1="568"
+     y1="211"
+     x2="628"
+     y2="211"
+     stroke="#8b939b"
+     stroke-width="1.2"
+     id="line58" />
+  <rect
+     x="628"
+     y="206"
+     width="46"
+     height="10"
+     rx="2"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect59" />
+  <text
+     x="734"
+     y="215"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c62828"
+     text-anchor="end"
+     id="text59">N</text>
+  <circle
+     cx="726"
+     cy="211"
+     r="7"
+     fill="#c62828"
+     id="circle59" />
+  <path
+     d="M723.34 208.34 L728.66 213.66 M728.66 208.34 L723.34 213.66"
+     stroke="#fff"
+     stroke-width="1.96"
+     stroke-linecap="round"
+     id="path59" />
+  <text
+     x="514"
+     y="242"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="start"
+     id="text60">soft-clip</text>
+  <rect
+     x="560"
+     y="234"
+     width="18"
+     height="9"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1"
+     id="rect60" />
+  <path
+     d="M758 170.0 H778"
+     stroke="#8a95a1"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path60" />
+  <rect
+     x="780"
+     y="20"
+     width="270"
+     height="300"
+     rx="10"
+     fill="#ffffff"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect61" />
+  <path
+     d="M780 30 A10 10 0 0 1 790 20 H1040 A10 10 0 0 1 1050 30 V62 H780 Z"
+     fill="#eef3f8"
+     id="path61" />
+  <line
+     x1="780"
+     y1="62"
+     x2="1050"
+     y2="62"
+     stroke="#cbd3db"
+     stroke-width="1"
+     id="line61" />
+  <circle
+     cx="802"
+     cy="41"
+     r="12"
+     fill="#1f3b57"
+     id="circle61" />
+  <text
+     x="802"
+     y="46"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="14"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text61">3</text>
+  <text
+     x="822"
+     y="46.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text62">BWA-MEM re-alignment</text>
+  <text
+     x="915.0"
+     y="290"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text63">Each read is clipped exactly at the junction;</text>
+  <text
+     x="915.0"
+     y="306"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text64">removes ambiguous STAR placements</text>
+  <line
+     x1="804"
+     y1="98"
+     x2="1026"
+     y2="98"
+     stroke="#2e6db4"
+     stroke-width="3"
+     id="line64" />
+  <text
+     x="804"
+     y="90"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="start"
+     id="text65"><tspan
+   style="font-style:italic"
+   id="tspan246">BCR</tspan> (chr22)</text>
+  <line
+     x1="804"
+     y1="218"
+     x2="1026"
+     y2="218"
+     stroke="#c9406f"
+     stroke-width="3"
+     id="line65" />
+  <text
+     x="804"
+     y="236"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="start"
+     id="text66"><tspan
+   style="font-style:italic"
+   id="tspan247">ABL1</tspan> (chr9)</text>
+  <rect
+     x="819.0"
+     y="152"
+     width="96"
+     height="14"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="1.2"
+     id="rect66" />
+  <rect
+     x="915.0"
+     y="152"
+     width="96"
+     height="14"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1.2"
+     id="rect67" />
+  <text
+     x="875.0"
+     y="144"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text67">fusion read</text>
+  <rect
+     x="819.0"
+     y="110"
+     width="96"
+     height="14"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="1.1"
+     id="rect68" />
+  <rect
+     x="915.0"
+     y="110"
+     width="96"
+     height="14"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="1"
+     id="rect69" />
+  <text
+     x="867.0"
+     y="120.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text69">primary</text>
+  <rect
+     x="819.0"
+     y="192"
+     width="96"
+     height="14"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="1"
+     id="rect70" />
+  <rect
+     x="915.0"
+     y="192"
+     width="96"
+     height="14"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1.1"
+     id="rect71" />
+  <text
+     x="963.0"
+     y="202.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text71">supplementary</text>
+  <path
+     d="M829.0 151 V128"
+     stroke="#2e6db4"
+     stroke-width="1.3"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path71" />
+  <path
+     d="M975.0 167 V189"
+     stroke="#c9406f"
+     stroke-width="1.3"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path72" />
+  <text
+     x="981.0"
+     y="180"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="start"
+     id="text72">SA tag</text>
+  <line
+     x1="915.0"
+     y1="106"
+     x2="915.0"
+     y2="210"
+     stroke="#d9822b"
+     stroke-width="1.2"
+     stroke-dasharray="4 3"
+     id="line72" />
+  <rect
+     x="801.57855"
+     y="250.02771"
+     width="234.524"
+     height="21.944555"
+     rx="5.5839043"
+     fill="#f3f5f7"
+     stroke="#d5dbe1"
+     stroke-width="1.05544"
+     id="rect72" />
+  <text
+     x="915.0"
+     y="265"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="middle"
+     id="text73">-Y -T 0 -B 6 -O 5 -E 2 -L 2,2 -K 15</text>
+  <path
+     d="M915.0 320 V344.0 H331.0 V366"
+     stroke="#8a95a1"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path73" />
+  <rect
+     x="196"
+     y="368"
+     width="270"
+     height="300"
+     rx="10"
+     fill="#ffffff"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect73" />
+  <path
+     d="M196 378 A10 10 0 0 1 206 368 H456 A10 10 0 0 1 466 378 V410 H196 Z"
+     fill="#eef3f8"
+     id="path74" />
+  <line
+     x1="196"
+     y1="410"
+     x2="466"
+     y2="410"
+     stroke="#cbd3db"
+     stroke-width="1"
+     id="line74" />
+  <circle
+     cx="218"
+     cy="389"
+     r="12"
+     fill="#1f3b57"
+     id="circle74" />
+  <text
+     x="218"
+     y="394"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="14"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text74">4</text>
+  <text
+     x="238"
+     y="394.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text75">Junction reads &amp; consensus</text>
+  <text
+     x="331.0"
+     y="638"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text76">Reads with an SA partner on the fusion</text>
+  <text
+     x="331.0"
+     y="654"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text77">chromosome are clustered per side</text>
+  <text
+     x="220"
+     y="434"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="start"
+     id="text78"><tspan
+   style="font-style:italic"
+   id="tspan254">BCR</tspan> side</text>
+  <text
+     x="442"
+     y="434"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="end"
+     id="text79"><tspan
+   style="font-style:italic"
+   id="tspan255">ABL1</tspan> side</text>
+  <text
+     x="220"
+     y="448"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text80">aligned → clipped</text>
+  <text
+     x="442"
+     y="448"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="end"
+     id="text81">clipped → aligned</text>
+  <rect
+     x="238"
+     y="462"
+     width="70"
+     height="10"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.9"
+     id="rect81" />
+  <rect
+     x="308"
+     y="462"
+     width="22"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect82" />
+  <rect
+     x="332"
+     y="462"
+     width="22"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect83" />
+  <rect
+     x="354"
+     y="462"
+     width="72"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.9"
+     id="rect84" />
+  <rect
+     x="220"
+     y="479"
+     width="88"
+     height="10"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.9"
+     id="rect85" />
+  <rect
+     x="308"
+     y="479"
+     width="18"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect86" />
+  <rect
+     x="336"
+     y="479"
+     width="18"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect87" />
+  <rect
+     x="354"
+     y="479"
+     width="60"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.9"
+     id="rect88" />
+  <rect
+     x="250"
+     y="496"
+     width="58"
+     height="10"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.9"
+     id="rect89" />
+  <rect
+     x="308"
+     y="496"
+     width="26"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect90" />
+  <rect
+     x="328"
+     y="496"
+     width="26"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect91" />
+  <rect
+     x="354"
+     y="496"
+     width="84"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.9"
+     id="rect92" />
+  <rect
+     x="228"
+     y="513"
+     width="80"
+     height="10"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.9"
+     id="rect93" />
+  <rect
+     x="308"
+     y="513"
+     width="14"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect94" />
+  <rect
+     x="340"
+     y="513"
+     width="14"
+     height="10"
+     rx="2"
+     fill="url(#hatch)"
+     stroke="#b9c0c7"
+     stroke-width="0.8"
+     id="rect95" />
+  <rect
+     x="354"
+     y="513"
+     width="66"
+     height="10"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.9"
+     id="rect96" />
+  <line
+     x1="308"
+     y1="456"
+     x2="308"
+     y2="568"
+     stroke="#d9822b"
+     stroke-width="1.2"
+     stroke-dasharray="4 3"
+     id="line96" />
+  <line
+     x1="354"
+     y1="456"
+     x2="354"
+     y2="568"
+     stroke="#d9822b"
+     stroke-width="1.2"
+     stroke-dasharray="4 3"
+     id="line97" />
+  <path
+     d="M264 534 V552"
+     stroke="#2e6db4"
+     stroke-width="1.3"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path97" />
+  <path
+     d="M396 534 V552"
+     stroke="#c9406f"
+     stroke-width="1.3"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path98" />
+  <rect
+     x="220"
+     y="556"
+     width="88"
+     height="14"
+     rx="3"
+     fill="#2e6db4"
+     stroke="none"
+     stroke-width="1"
+     id="rect98" />
+  <rect
+     x="354"
+     y="556"
+     width="84"
+     height="14"
+     rx="3"
+     fill="#c9406f"
+     stroke="none"
+     stroke-width="1"
+     id="rect99" />
+  <text
+     x="264"
+     y="590"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text99">consensus</text>
+  <text
+     x="264"
+     y="603"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text100">+ supporting reads</text>
+  <text
+     x="396"
+     y="590"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text101">consensus</text>
+  <text
+     x="396"
+     y="603"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text102">+ supporting reads</text>
+  <path
+     d="M466 518.0 H486"
+     stroke="#8a95a1"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path102" />
+  <rect
+     x="488"
+     y="368"
+     width="270"
+     height="300"
+     rx="10"
+     fill="#ffffff"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect102" />
+  <path
+     d="M488 378 A10 10 0 0 1 498 368 H748 A10 10 0 0 1 758 378 V410 H488 Z"
+     fill="#eef3f8"
+     id="path103" />
+  <line
+     x1="488"
+     y1="410"
+     x2="758"
+     y2="410"
+     stroke="#cbd3db"
+     stroke-width="1"
+     id="line103" />
+  <circle
+     cx="510"
+     cy="389"
+     r="12"
+     fill="#1f3b57"
+     id="circle103" />
+  <text
+     x="510"
+     y="394"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="14"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text103">5</text>
+  <text
+     x="530"
+     y="394.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text104">Microhomology detection</text>
+  <text
+     x="623"
+     y="638"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5px"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text105">Longest sequence that ends the <tspan
+   style="font-style:italic"
+   id="tspan243">BCR</tspan> consensus</text>
+  <text
+     x="623"
+     y="654"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5px"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text106">and starts the <tspan
+   style="font-style:italic"
+   id="tspan244">ABL1</tspan> consensus</text>
+  <text
+     x="504.25"
+     y="442"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="start"
+     id="text107"><tspan
+   style="font-style:italic"
+   id="tspan252">BCR</tspan> sequence</text>
+  <rect
+     x="504.25"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.8"
+     id="rect107" />
+  <text
+     x="510.5"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text108">…</text>
+  <rect
+     x="516.75"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.8"
+     id="rect108" />
+  <text
+     x="523.0"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text109">G</text>
+  <rect
+     x="529.25"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.8"
+     id="rect109" />
+  <text
+     x="535.5"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text110">C</text>
+  <rect
+     x="541.75"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.8"
+     id="rect110" />
+  <text
+     x="548.0"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text111">T</text>
+  <rect
+     x="554.25"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.8"
+     id="rect111" />
+  <text
+     x="560.5"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text112">G</text>
+  <rect
+     x="566.75"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.8"
+     id="rect112" />
+  <text
+     x="573.0"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text113">T</text>
+  <rect
+     x="579.25"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="0.8"
+     id="rect113" />
+  <text
+     x="585.5"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text114">G</text>
+  <rect
+     x="591.75"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect114" />
+  <text
+     x="598.0"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text115">G</text>
+  <rect
+     x="604.25"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect115" />
+  <text
+     x="610.5"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text116">A</text>
+  <rect
+     x="616.75"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect116" />
+  <text
+     x="623.0"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text117">G</text>
+  <rect
+     x="629.25"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect117" />
+  <text
+     x="635.5"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text118">T</text>
+  <rect
+     x="641.75"
+     y="450"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect118" />
+  <text
+     x="648.0"
+     y="464"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text119">G</text>
+  <rect
+     x="591.75"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect119" />
+  <text
+     x="598.0"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text120">G</text>
+  <rect
+     x="604.25"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect120" />
+  <text
+     x="610.5"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text121">A</text>
+  <rect
+     x="616.75"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect121" />
+  <text
+     x="623.0"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text122">G</text>
+  <rect
+     x="629.25"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect122" />
+  <text
+     x="635.5"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text123">T</text>
+  <rect
+     x="641.75"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="0.8"
+     id="rect123" />
+  <text
+     x="648.0"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text124">G</text>
+  <rect
+     x="654.25"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.8"
+     id="rect124" />
+  <text
+     x="660.5"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text125">G</text>
+  <rect
+     x="666.75"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.8"
+     id="rect125" />
+  <text
+     x="673.0"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text126">G</text>
+  <rect
+     x="679.25"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.8"
+     id="rect126" />
+  <text
+     x="685.5"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text127">T</text>
+  <rect
+     x="691.75"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.8"
+     id="rect127" />
+  <text
+     x="698.0"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text128">T</text>
+  <rect
+     x="704.25"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.8"
+     id="rect128" />
+  <text
+     x="710.5"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text129">T</text>
+  <rect
+     x="716.75"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.8"
+     id="rect129" />
+  <text
+     x="723.0"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text130">T</text>
+  <rect
+     x="729.25"
+     y="496"
+     width="12.5"
+     height="19"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="0.8"
+     id="rect130" />
+  <text
+     x="735.5"
+     y="510"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text131">…</text>
+  <text
+     x="741.75"
+     y="534"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="end"
+     id="text132"><tspan
+   style="font-style:italic"
+   id="tspan253">ABL1</tspan> sequence</text>
+  <line
+     x1="598.0"
+     y1="471"
+     x2="598.0"
+     y2="494"
+     stroke="#d9822b"
+     stroke-width="1"
+     stroke-dasharray="2 2"
+     id="line132" />
+  <line
+     x1="610.5"
+     y1="471"
+     x2="610.5"
+     y2="494"
+     stroke="#d9822b"
+     stroke-width="1"
+     stroke-dasharray="2 2"
+     id="line133" />
+  <line
+     x1="623.0"
+     y1="471"
+     x2="623.0"
+     y2="494"
+     stroke="#d9822b"
+     stroke-width="1"
+     stroke-dasharray="2 2"
+     id="line134" />
+  <line
+     x1="635.5"
+     y1="471"
+     x2="635.5"
+     y2="494"
+     stroke="#d9822b"
+     stroke-width="1"
+     stroke-dasharray="2 2"
+     id="line135" />
+  <line
+     x1="648.0"
+     y1="471"
+     x2="648.0"
+     y2="494"
+     stroke="#d9822b"
+     stroke-width="1"
+     stroke-dasharray="2 2"
+     id="line136" />
+  <rect
+     x="590.75"
+     y="446"
+     width="64.5"
+     height="73"
+     rx="3"
+     fill="none"
+     stroke="#d9822b"
+     stroke-width="1.6"
+     id="rect136" />
+  <text
+     x="623.0"
+     y="564"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="13"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text136">Shared 5 bp microhomology</text>
+  <text
+     x="623.0"
+     y="584"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text137">GAGTG</text>
+  <text
+     x="623.0"
+     y="604"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text138">(K562 junction)</text>
+  <path
+     d="M758 518.0 H778"
+     stroke="#8a95a1"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path138" />
+  <rect
+     x="780"
+     y="368"
+     width="270"
+     height="300"
+     rx="10"
+     fill="#ffffff"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect138" />
+  <path
+     d="M780 378 A10 10 0 0 1 790 368 H1040 A10 10 0 0 1 1050 378 V410 H780 Z"
+     fill="#eef3f8"
+     id="path139" />
+  <line
+     x1="780"
+     y1="410"
+     x2="1050"
+     y2="410"
+     stroke="#cbd3db"
+     stroke-width="1"
+     id="line139" />
+  <circle
+     cx="802"
+     cy="389"
+     r="12"
+     fill="#1f3b57"
+     id="circle139" />
+  <text
+     x="802"
+     y="394"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="14"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="middle"
+     id="text139">6</text>
+  <text
+     x="822"
+     y="394.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text140">Cross-check &amp; MMEJ call</text>
+  <text
+     x="915.0"
+     y="638"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text141">Soft-clip comparison detects two adjacent</text>
+  <text
+     x="811.9"
+     y="654"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="normal"
+     fill="#5b6672"
+     id="text142">copies; ≥3 bp with a single copy: MMEJ<tspan
+   dy="-4.4"
+   font-size="8.6"
+   id="tspan141">+</tspan></text>
+  <text
+     x="800"
+     y="438"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text143">One copy retained</text>
+  <rect
+     x="800"
+     y="446"
+     width="60"
+     height="22"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="1.1"
+     id="rect143" />
+  <text
+     x="830.0"
+     y="461"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text144">…CTGTG</text>
+  <rect
+     x="862"
+     y="446"
+     width="50"
+     height="22"
+     rx="2"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="1.1"
+     id="rect144" />
+  <text
+     x="887.0"
+     y="461"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text145">GAGTG</text>
+  <rect
+     x="914"
+     y="446"
+     width="60"
+     height="22"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1.1"
+     id="rect145" />
+  <text
+     x="944.0"
+     y="461"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text146">GGTTT…</text>
+  <path
+     d="M977 457 H984"
+     stroke="#2e9e5b"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path146" />
+  <rect
+     x="986"
+     y="445"
+     width="54"
+     height="24"
+     rx="12"
+     fill="#2e9e5b"
+     stroke="none"
+     stroke-width="1"
+     id="rect146" />
+  <text
+     x="991.9"
+     y="462"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="bold"
+     fill="#ffffff"
+     id="text147">MMEJ<tspan
+   dy="-4.4"
+   font-size="8.6"
+   id="tspan146">+</tspan></text>
+  <text
+     x="800"
+     y="510"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text148">Two copies retained</text>
+  <rect
+     x="800"
+     y="518"
+     width="54"
+     height="22"
+     rx="2"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="1.1"
+     id="rect148" />
+  <text
+     x="827.0"
+     y="533"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="middle"
+     id="text149">…CTCG</text>
+  <rect
+     x="856"
+     y="518"
+     width="32"
+     height="22"
+     rx="2"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="1.1"
+     id="rect149" />
+  <text
+     x="872.0"
+     y="533"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text150">AGG</text>
+  <rect
+     x="890"
+     y="518"
+     width="32"
+     height="22"
+     rx="2"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="1.1"
+     id="rect150" />
+  <text
+     x="906.0"
+     y="533"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="middle"
+     id="text151">AGG</text>
+  <rect
+     x="924"
+     y="518"
+     width="50"
+     height="22"
+     rx="2"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1.1"
+     id="rect151" />
+  <text
+     x="949.0"
+     y="533"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="12"
+     font-weight="normal"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="middle"
+     id="text152">CTGA…</text>
+  <line
+     x1="889"
+     y1="514"
+     x2="889"
+     y2="544"
+     stroke="#1d2733"
+     stroke-width="1"
+     stroke-dasharray="2 2"
+     id="line152" />
+  <path
+     d="M977 529 H984"
+     stroke="#c62828"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path152" />
+  <rect
+     x="986"
+     y="517"
+     width="54"
+     height="24"
+     rx="12"
+     fill="#c62828"
+     stroke="none"
+     stroke-width="1"
+     id="rect152" />
+  <text
+     x="991.9"
+     y="534"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="11.5"
+     font-weight="bold"
+     fill="#ffffff"
+     id="text153">MMEJ<tspan
+   dy="-4.4"
+   font-size="8.6"
+   id="tspan152">−</tspan></text>
+  <rect
+     x="800"
+     y="572"
+     width="11"
+     height="11"
+     rx="0"
+     fill="#dce9f7"
+     stroke="#2e6db4"
+     stroke-width="1"
+     id="rect153" />
+  <text
+     x="816"
+     y="581.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5px"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text154"><tspan
+       style="font-style:italic"
+       id="tspan250">BCR</tspan></text>
+  <rect
+     x="866"
+     y="572"
+     width="11"
+     height="11"
+     rx="0"
+     fill="#f8d9e5"
+     stroke="#c9406f"
+     stroke-width="1"
+     id="rect154" />
+  <text
+     x="882"
+     y="581.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5px"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text155"><tspan
+       style="font-style:italic"
+       id="tspan251">ABL1</tspan></text>
+  <rect
+     x="932"
+     y="572"
+     width="11"
+     height="11"
+     rx="0"
+     fill="#fbe3c6"
+     stroke="#d9822b"
+     stroke-width="1"
+     id="rect155" />
+  <text
+     x="948"
+     y="581.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text156">shared</text>
+  <text
+     x="800.0"
+     y="604"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     fill="#5b6672"
+     id="text157">No shared sequence or &lt;3 bp: MMEJ<tspan
+   dy="-4.0"
+   font-size="7.9"
+   id="tspan156">−</tspan></text>
+  <path
+     d="M1050 518.0 H1078"
+     stroke="#8a95a1"
+     stroke-width="1.6"
+     fill="none"
+     marker-end="url(#arr)"
+     id="path157" />
+  <rect
+     x="1080"
+     y="368"
+     width="164"
+     height="300"
+     rx="10"
+     fill="#f7f9fb"
+     stroke="#cbd3db"
+     stroke-width="1.2"
+     id="rect157" />
+  <text
+     x="1162.0"
+     y="395"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="15"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="middle"
+     id="text158">Output</text>
+  <rect
+     x="1092"
+     y="410"
+     width="140"
+     height="76"
+     rx="0"
+     fill="#ffffff"
+     stroke="#9aa5b1"
+     stroke-width="1"
+     id="rect158" />
+  <rect
+     x="1092"
+     y="410"
+     width="140"
+     height="17"
+     rx="0"
+     fill="#2e9e5b"
+     stroke="none"
+     stroke-width="1"
+     id="rect159" />
+  <text
+     x="1098"
+     y="422.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="start"
+     id="text159">sample</text>
+  <text
+     x="1142"
+     y="422.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="start"
+     id="text160">MH</text>
+  <text
+     x="1192"
+     y="422.5"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ffffff"
+     text-anchor="start"
+     id="text161">call</text>
+  <text
+     x="1098"
+     y="441.0"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text162">S1</text>
+  <text
+     x="1142"
+     y="441.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="start"
+     id="text163">GAGTG</text>
+  <text
+     x="1192.0"
+     y="441.0"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     fill="#2e9e5b"
+     id="text164">MMEJ<tspan
+   dy="-3.6"
+   font-size="7.1"
+   id="tspan163">+</tspan></text>
+  <line
+     x1="1092"
+     y1="446.6"
+     x2="1232"
+     y2="446.6"
+     stroke="#dde2e7"
+     stroke-width="0.8"
+     id="line164" />
+  <text
+     x="1098"
+     y="460.6"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text165">S2</text>
+  <text
+     x="1142"
+     y="460.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c26a0e"
+     text-anchor="start"
+     id="text166">AGG</text>
+  <text
+     x="1192.0"
+     y="460.6"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     fill="#c62828"
+     id="text167">MMEJ<tspan
+   dy="-3.6"
+   font-size="7.1"
+   id="tspan166">−</tspan></text>
+  <line
+     x1="1092"
+     y1="466.2"
+     x2="1232"
+     y2="466.2"
+     stroke="#dde2e7"
+     stroke-width="0.8"
+     id="line167" />
+  <text
+     x="1098"
+     y="480.2"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#1d2733"
+     text-anchor="start"
+     id="text168">S3</text>
+  <text
+     x="1142"
+     y="480.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="9.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="start"
+     id="text169">–</text>
+  <text
+     x="1192.0"
+     y="480.2"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="9.5"
+     font-weight="bold"
+     fill="#c62828"
+     id="text170">MMEJ<tspan
+   dy="-3.6"
+   font-size="7.1"
+   id="tspan169">−</tspan></text>
+  <text
+     x="1162.0"
+     y="502"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text171">results table (.tsv)</text>
+  <rect
+     x="1092"
+     y="518"
+     width="140"
+     height="54"
+     rx="0"
+     fill="#ffffff"
+     stroke="#9aa5b1"
+     stroke-width="1"
+     id="rect171" />
+  <text
+     x="1097.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text172">G</text>
+  <text
+     x="1107.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#0000ff"
+     text-anchor="middle"
+     id="text173">C</text>
+  <text
+     x="1117.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text174">T</text>
+  <text
+     x="1127.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text175">G</text>
+  <text
+     x="1137.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text176">T</text>
+  <text
+     x="1147.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text177">G</text>
+  <text
+     x="1157.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text178">G</text>
+  <text
+     x="1167.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#009600"
+     text-anchor="middle"
+     id="text179">A</text>
+  <text
+     x="1177.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text180">G</text>
+  <text
+     x="1187.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text181">T</text>
+  <text
+     x="1197.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text182">G</text>
+  <text
+     x="1207.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text183">T</text>
+  <text
+     x="1217.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text184">T</text>
+  <text
+     x="1227.0"
+     y="528"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text185">T</text>
+  <rect
+     x="1094"
+     y="533.0"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect185" />
+  <text
+     x="1207.0"
+     y="538.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text186">G</text>
+  <text
+     x="1217.0"
+     y="538.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text187">T</text>
+  <text
+     x="1227.0"
+     y="538.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text188">T</text>
+  <rect
+     x="1094"
+     y="540.4"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect188" />
+  <text
+     x="1207.0"
+     y="545.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text189">G</text>
+  <text
+     x="1217.0"
+     y="545.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text190">T</text>
+  <text
+     x="1227.0"
+     y="545.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text191">T</text>
+  <rect
+     x="1094"
+     y="547.8"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect191" />
+  <text
+     x="1207.0"
+     y="553.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text192">G</text>
+  <text
+     x="1217.0"
+     y="553.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text193">T</text>
+  <text
+     x="1227.0"
+     y="553.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text194">T</text>
+  <rect
+     x="1094"
+     y="555.2"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect194" />
+  <text
+     x="1207.0"
+     y="560.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text195">G</text>
+  <text
+     x="1217.0"
+     y="560.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text196">T</text>
+  <text
+     x="1227.0"
+     y="560.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text197">T</text>
+  <rect
+     x="1094"
+     y="562.6"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect197" />
+  <text
+     x="1207.0"
+     y="567.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text198">G</text>
+  <text
+     x="1217.0"
+     y="567.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text199">T</text>
+  <text
+     x="1227.0"
+     y="567.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text200">T</text>
+  <line
+     x1="1202.0"
+     y1="531"
+     x2="1202.0"
+     y2="571"
+     stroke="#1d2733"
+     stroke-width="0.8"
+     stroke-dasharray="2 1.5"
+     id="line200" />
+  <rect
+     x="1152.0"
+     y="519.5"
+     width="50.0"
+     height="11"
+     rx="0"
+     fill="none"
+     stroke="#c62828"
+     stroke-width="1.2"
+     id="rect200" />
+  <rect
+     x="1095"
+     y="560"
+     width="26"
+     height="10"
+     rx="0"
+     fill="#ffffff"
+     stroke="none"
+     stroke-width="1"
+     id="rect201" />
+  <text
+     x="1097"
+     y="568"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#1f5fa8"
+     text-anchor="start"
+     id="text201"><tspan
+       style="font-style:italic"
+       id="tspan248">BCR</tspan></text>
+  <rect
+     x="1092"
+     y="576"
+     width="140"
+     height="54"
+     rx="0"
+     fill="#ffffff"
+     stroke="#9aa5b1"
+     stroke-width="1"
+     id="rect202" />
+  <text
+     x="1097.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text202">T</text>
+  <text
+     x="1107.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text203">T</text>
+  <text
+     x="1117.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text204">T</text>
+  <text
+     x="1127.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text205">T</text>
+  <text
+     x="1137.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#009600"
+     text-anchor="middle"
+     id="text206">A</text>
+  <text
+     x="1147.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text207">G</text>
+  <text
+     x="1157.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#009600"
+     text-anchor="middle"
+     id="text208">A</text>
+  <text
+     x="1167.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text209">G</text>
+  <text
+     x="1177.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text210">T</text>
+  <text
+     x="1187.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text211">G</text>
+  <text
+     x="1197.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text212">G</text>
+  <text
+     x="1207.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text213">G</text>
+  <text
+     x="1217.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text214">T</text>
+  <text
+     x="1227.0"
+     y="586"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="7.5"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text215">T</text>
+  <rect
+     x="1094"
+     y="591.0"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect215" />
+  <text
+     x="1097.0"
+     y="596.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#0000ff"
+     text-anchor="middle"
+     id="text216">C</text>
+  <text
+     x="1107.0"
+     y="596.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text217">T</text>
+  <text
+     x="1117.0"
+     y="596.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text218">G</text>
+  <text
+     x="1127.0"
+     y="596.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text219">T</text>
+  <text
+     x="1137.0"
+     y="596.2"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text220">G</text>
+  <rect
+     x="1094"
+     y="598.4"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect220" />
+  <text
+     x="1097.0"
+     y="603.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#0000ff"
+     text-anchor="middle"
+     id="text221">C</text>
+  <text
+     x="1107.0"
+     y="603.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text222">T</text>
+  <text
+     x="1117.0"
+     y="603.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text223">G</text>
+  <text
+     x="1127.0"
+     y="603.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text224">T</text>
+  <text
+     x="1137.0"
+     y="603.6"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text225">G</text>
+  <rect
+     x="1094"
+     y="605.8"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect225" />
+  <text
+     x="1097.0"
+     y="611.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#0000ff"
+     text-anchor="middle"
+     id="text226">C</text>
+  <text
+     x="1107.0"
+     y="611.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text227">T</text>
+  <text
+     x="1117.0"
+     y="611.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text228">G</text>
+  <text
+     x="1127.0"
+     y="611.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text229">T</text>
+  <text
+     x="1137.0"
+     y="611.0"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text230">G</text>
+  <rect
+     x="1094"
+     y="613.2"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect230" />
+  <text
+     x="1097.0"
+     y="618.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#0000ff"
+     text-anchor="middle"
+     id="text231">C</text>
+  <text
+     x="1107.0"
+     y="618.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text232">T</text>
+  <text
+     x="1117.0"
+     y="618.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text233">G</text>
+  <text
+     x="1127.0"
+     y="618.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text234">T</text>
+  <text
+     x="1137.0"
+     y="618.4000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text235">G</text>
+  <rect
+     x="1094"
+     y="620.6"
+     width="136"
+     height="5.6"
+     rx="0"
+     fill="#c4c8cc"
+     stroke="none"
+     stroke-width="1"
+     id="rect235" />
+  <text
+     x="1097.0"
+     y="625.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#0000ff"
+     text-anchor="middle"
+     id="text236">C</text>
+  <text
+     x="1107.0"
+     y="625.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text237">T</text>
+  <text
+     x="1117.0"
+     y="625.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text238">G</text>
+  <text
+     x="1127.0"
+     y="625.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#ff0000"
+     text-anchor="middle"
+     id="text239">T</text>
+  <text
+     x="1137.0"
+     y="625.8000000000001"
+     font-family="'Courier New', Courier, 'Liberation Mono', monospace"
+     font-size="6.2"
+     font-weight="bold"
+     font-style="normal"
+     fill="#d17105"
+     text-anchor="middle"
+     id="text240">G</text>
+  <line
+     x1="1142.0"
+     y1="589"
+     x2="1142.0"
+     y2="629"
+     stroke="#1d2733"
+     stroke-width="0.8"
+     stroke-dasharray="2 1.5"
+     id="line240" />
+  <rect
+     x="1142.0"
+     y="577.5"
+     width="50.0"
+     height="11"
+     rx="0"
+     fill="none"
+     stroke="#c62828"
+     stroke-width="1.2"
+     id="rect240" />
+  <rect
+     x="1201"
+     y="618"
+     width="28"
+     height="10"
+     rx="0"
+     fill="#ffffff"
+     stroke="none"
+     stroke-width="1"
+     id="rect241" />
+  <text
+     x="1227"
+     y="626"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="8px"
+     font-weight="bold"
+     font-style="normal"
+     fill="#c2185b"
+     text-anchor="end"
+     id="text241"><tspan
+       style="font-style:italic"
+       id="tspan249">ABL1</tspan></text>
+  <text
+     x="1162.0"
+     y="648"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text242">IGV screenshots</text>
+  <text
+     x="1162.0"
+     y="661"
+     font-family="Arial, Helvetica, 'Liberation Sans', sans-serif"
+     font-size="10.5"
+     font-weight="normal"
+     font-style="normal"
+     fill="#5b6672"
+     text-anchor="middle"
+     id="text243">(BCR and ABL1)</text>
+</svg>

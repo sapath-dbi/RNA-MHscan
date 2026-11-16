@@ -1,0 +1,15 @@
+name: rna-mhscan
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pysam>=0.21
+  - pyyaml>=6
+  - samtools>=1.15
+  - bwa>=0.7.12        # manuscript: 0.7.12
+  - pytest>=7
+  # optional, for snapshots:  igv  xvfb (Linux servers)
+  - pip
+  - pip:
+      - -e .

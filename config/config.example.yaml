@@ -1,0 +1,32 @@
+# RNA-MHscan configuration. Any option of `rna-mhscan run --help` can be set here
+# (use underscores). Command-line options override this file.
+# Usage: rna-mhscan run --config config/config.example.yaml
+
+samplesheet: config/samplesheet.example.csv
+reference: /path/to/human_g1k_v37_decoy.fasta   # must have .fai and BWA index (bwa index)
+outdir: rna-mhscan_out
+threads: 8
+
+# Chromosome names in the reference: 22/9 for b37, chr22/chr9 for hg19/UCSC
+chrom_bcr: "22"
+chrom_abl1: "9"
+
+# Extraction
+extract_window: 5        # bp around each breakpoint used to pull candidate reads
+min_softclip: 10         # longest soft-clip block must be >= this (and no N in CIGAR)
+
+# Re-alignment
+bwa_args: "-Y -T 0 -B 6 -O 5 -E 2 -L 2,2 -K 15"
+
+# Calling
+bp_window: 30            # breakpoint +/- window for the read-span filter
+read_length: 146         # read span used by the window filter
+anchor_nt: 5             # breakpoint-proximal bases used to bucket reads
+min_overlap: 10          # overlap needed to join a cluster
+mmej_min: 3              # microhomology length called MMEJ+
+
+# Optional
+# inversions: inversions.csv    # columns: sample_id, inversion_read_count
+igv: false
+igv_cmd: "xvfb-run -a igv.sh"
+igv_window: 1

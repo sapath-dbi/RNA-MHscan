@@ -1,0 +1,4 @@
+sample_id,chimeric_alignment,main_alignment,bcr_breakpoint,abl1_breakpoint
+DEMO1_MMEJpos_GAGTG,data/DEMO1_MMEJpos_GAGTG.Chimeric.bam,data/DEMO1_MMEJpos_GAGTG.Aligned.bam,7000,7001
+DEMO2_tandem_AGG,data/DEMO2_tandem_AGG.Chimeric.bam,data/DEMO2_tandem_AGG.Aligned.bam,15000,15001
+DEMO3_blunt,data/DEMO3_blunt.Chimeric.bam,,23000,23001
