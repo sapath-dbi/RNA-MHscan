@@ -68,7 +68,7 @@ Check the result: `diff demo_out/rna-mhscan_results.tsv demo/expected_output/rna
 | --- | --- |
 | samplesheet (CSV) | `sample_id`, `chimeric_alignment`, `main_alignment` (optional), `bcr_breakpoint`, `abl1_breakpoint` (1-based) |
 | alignments | STAR `Chimeric.out` and `Aligned.out` as BAM or CRAM |
-| reference | FASTA used for alignment (GRCh37 b37 decoy in the manuscript), with `.fai` and BWA index |
+| reference | FASTA used for alignment, with `.fai` and BWA index. The manuscript used GRCh37 b37 decoy (`human_g1k_v37_decoy.fasta`) from the GATK resource bundle ([download](https://storage.googleapis.com/gatk-legacy-bundles/b37/human_g1k_v37_decoy.fasta)); see [docs/manual.md](docs/manual.md#input) for download and indexing |
 
 ## Output
 
