@@ -98,6 +98,6 @@ Full reference: [docs/manual.md](docs/manual.md). Method details: [docs/method.m
 
 ## Licence
 
-RNA-MHscan is free for **non-commercial academic research use only**. Redistribution, publication of
+RNA-MHscan is free for non-commercial academic research use only. Redistribution, publication of
 modified versions and any commercial use require prior written permission from the copyright
 holder. See [LICENSE](LICENSE) for the full terms. Questions and bug reports: GitHub issue tracker.
