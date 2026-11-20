@@ -35,7 +35,7 @@ BCR and ABL1 breakpoints for every sample.
 ```bash
 git clone https://github.com/sapath-dbi/RNA-MHscan.git
 cd RNA-MHscan
-conda env create -f environment.yml      # Python, pysam, samtools, BWA
+conda env create -f environment.yml     
 conda activate rna-mhscan
 rna-mhscan --version
 ```
