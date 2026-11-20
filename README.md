@@ -43,7 +43,7 @@ rna-mhscan --version
 Docker: `docker build -t rna-mhscan .`, then
 `docker run --rm -v "$PWD":/work -w /work rna-mhscan run -s samples.csv -r ref.fa -o out`.
 
-## Quick start: run the demo
+## DEMO
 
 ```bash
 rna-mhscan run --samplesheet demo/samplesheet.csv \
