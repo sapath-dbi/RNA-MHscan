@@ -8,7 +8,7 @@ total-RNA hybridization-capture sequencing.**
 <!-- DOI badge: add after the first Zenodo release -->
 
 Total-RNA capture sequencing retains pre-spliced transcripts, so reads spanning the genomic
-*BCR::ABL1* junction are present in RNA data. Given STAR alignments and curated BCR and ABL1
+*BCR::ABL1* junction are present in RNA data. Given STAR alignments and curated _BCR_ and _ABL1_
 breakpoint coordinates, RNA-MHscan reconstructs the sequence on each side of the junction,
 reports the microhomology shared by *BCR* and *ABL1*, and classifies each sample as
 **MMEJ⁺** (≥3 bp microhomology, one copy retained at the junction) or **MMEJ⁻**.
@@ -17,15 +17,15 @@ reports the microhomology shared by *BCR* and *ABL1*, and classifies each sample
 
 ## Workflow
 
-1. **QC** – every CRAM/BAM is checked with `samtools quickcheck` (truncation, missing EOF block, invalid header).
-2. **Candidate junction reads** – soft-clipped reads at the BCR and ABL1 breakpoints (±5 bp) are taken from the STAR chimeric and main alignments with all their mates and split segments; reads are kept if their longest soft-clip is ≥10 bp and they are not spliced (no `N`).
+1. **QC** – every CRAM/BAM is checked with `samtools quickcheck` (for truncation, missing EOF block, invalid header).
+2. **Candidate junction reads** – soft-clipped reads at the _BCR_ and _ABL1_ breakpoints (±5 bp) are taken from the STAR chimeric and main alignments with all their mates and split segments; reads are kept if their longest soft-clip is ≥10 bp and they are not spliced (no `N`).
 3. **BWA-MEM re-alignment** – reads are re-aligned (`-Y -T 0 -B 6 -O 5 -E 2 -L 2,2 -K 15`) so each split read is clipped exactly at the junction. This removes ambiguous STAR chimeric placements that can create false microhomology.
-4. **Junction reads and consensus** – BCR-side (aligned → clipped) and ABL1-side (clipped → aligned) reads with a supplementary alignment on the fusion partner are clustered, and a consensus is built for each side.
-5. **Microhomology** – the longest sequence that ends the BCR consensus and starts the ABL1 consensus.
-6. **Cross-check and classification** – candidates are compared with the soft-clipped sequence; a junction that keeps *two* adjacent copies of the motif (e.g. `AGG|AGG`) is MMEJ⁻.
+4. **Junction reads and consensus** – _BCR_-side (aligned → clipped) and _ABL1_-side (clipped → aligned) reads with a supplementary alignment on the fusion partner are clustered, and a consensus is built for each side.
+5. **Microhomology** – the longest sequence that ends the _BCR_ consensus and starts the _ABL1_ consensus.
+7. **Cross-check and classification** – candidates are compared with the soft-clipped sequence; a junction that keeps *two* adjacent copies of the motif (e.g. `AGG|AGG`) is MMEJ⁻.
 
-Output: one results table per run, plus IGV batch files and optional IGV screenshots of the
-BCR and ABL1 breakpoints for every sample.
+Output: one results table per run, IGV batch files and optional IGV screenshots of the
+_BCR_ and _ABL1_ breakpoints for every sample.
 
 <!-- Optional: insert Supplementary Figure SR2 here as docs/images/example_mmej_classification.svg
 ![MMEJ+ and MMEJ- examples](docs/images/example_mmej_classification.svg) -->
@@ -53,7 +53,7 @@ rna-mhscan run --samplesheet demo/samplesheet.csv \
 
 The demo has three small samples with a known answer:
 
-| sample | junction (BCR \| ABL1) | expected |
+| sample | junction (_BCR_ \| _ABL1_) | expected |
 | --- | --- | --- |
 | DEMO1_MMEJpos_GAGTG | `…GCTGTG GAGTG GGTTTT…` (K562-like, one copy of GAGTG) | MMEJ⁺, 5 bp |
 | DEMO2_tandem_AGG | `…TCTCG AGG AGG CTGAAT…` (both copies of AGG kept) | MMEJ⁻ |
